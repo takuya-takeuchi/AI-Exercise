@@ -2,9 +2,9 @@
 
 | Field                               | Value                                  |
 | ----------------------------------- | -------------------------------------- |
-| Status                              | Draft                                  |
+| Status                              | Accepted                               |
 | Priority                            | Must                                   |
-| Related Functional Requirements     | FUN-004                       |
+| Related Functional Requirements     | FUN-003                                |
 | Related Security Requirements       |                                        |
 | Related Non-Functional Requirements |                                        |
 | Related ADR                         |                                        |
@@ -23,11 +23,7 @@
 
 | Field | Description |
 | ----- | ----------- |
-| `detection_id` | UUID: 検出結果セットを一意に識別するID |
-| `image_id` | UUID: 対象となる画像のID |
-| `timestamp` | ISO8601: 検出が実行された日時 |
 | `objects` | Array[Object]: 検出されたオブジェクトのリスト。各要素は以下の構造を持つ: |
-| `objects[].object_id` | Integer: オブジェクトのインデックス/ID |
 | `objects[].category` | String: 検出されたカテゴリ名 |
 | `objects[].confidence` | Float: 検出の信頼度スコア (0.0 - 1.0) |
 | `objects[].bounding_box` | Object: 検出枠の座標情報 (`x`, `y`, `width`, `height`) |
@@ -45,7 +41,7 @@
 
 ## Interface Requirement
 
-* このデータは、API（REST/gRPC）経由でフロントエンドおよび外部システムに提供される。
+* このデータは、API 経由でフロントエンドおよび外部システムに提供される。
 
 ## Ownership and Access
 
@@ -64,7 +60,7 @@
 | ------- | ----------- |
 | Created | 検出実行完了時 |
 | Updated | なし |
-| Deleted | プロセス終了時 |
+| Deleted | 検出実行返却後 |
 
 ## Retention
 

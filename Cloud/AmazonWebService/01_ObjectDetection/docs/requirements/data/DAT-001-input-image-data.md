@@ -2,7 +2,7 @@
 
 | Field                               | Value                                  |
 | ----------------------------------- | -------------------------------------- |
-| Status                              | Draft                                  |
+| Status                              | Accepted                                  |
 | Priority                            | Must                                   |
 | Related Functional Requirements     | FUN-003                       |
 | Related Security Requirements       |                                        |
@@ -23,11 +23,7 @@
 
 | Field | Description |
 | ----- | ----------- |
-| `image_id` | UUID: 画像を一意に識別するID |
-| `file_name` | String: 元のファイル名 |
 | `content` | Binary: 画像のバイナリデータ |
-| `mime_type` | String: 画像のMIMEタイプ (e.g., `image/jpeg`) |
-| `dimensions` | Object: 画像の解像度 (`width`, `height`) |
 
 ## Constraints
 
@@ -39,7 +35,7 @@
 
 ## Interface Requirement
 
-* このデータは、API（REST/gRPC）経由でフロントエンドおよび外部システムに提供される。
+* このデータは、API 経由でフロントエンドおよび外部システムに提供される。
 
 ## Ownership and Access
 
@@ -58,7 +54,7 @@
 | ------- | ----------- |
 | Created | 画像アップロード時 |
 | Updated | なし |
-| Deleted | プロセス終了時 |
+| Deleted | 検出実行終了後 |
 
 ## Retention
 
