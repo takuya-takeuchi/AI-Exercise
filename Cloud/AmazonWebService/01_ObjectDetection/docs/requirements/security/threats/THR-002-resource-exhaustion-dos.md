@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | ID | THR-002 |
-| Status | Proposed |
+| Status | Accepted |
 | Severity | High |
 | Category | Input Validation |
 | Owner | TBD |

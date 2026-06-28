@@ -1,7 +1,5 @@
 # NFR-XXX: <Title>
 
-## Metadata
-
 | Field | Value |
 |---|---|
 | ID | NFR-XXX |

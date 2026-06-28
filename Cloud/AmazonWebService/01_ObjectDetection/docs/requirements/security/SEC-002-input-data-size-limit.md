@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | ID | SEC-002 |
-| Status | Proposed |
+| Status | Accepted |
 | Priority | Must |
 | Category | Input Validation |
 | Owner | TBD |
