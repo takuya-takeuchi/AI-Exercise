@@ -1,7 +1,5 @@
 # SEC-001: Token and Session Policy
 
-## Metadata
-
 | Field | Value |
 |---|---|
 | ID | SEC-001 |

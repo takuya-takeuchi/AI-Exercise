@@ -1,7 +1,5 @@
 # THR-001: トークンの濫用 (Token Abuse)
 
-## Metadata
-
 | Field | Value |
 |---|---|
 | ID | THR-001 |

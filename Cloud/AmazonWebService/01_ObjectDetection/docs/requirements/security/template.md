@@ -1,7 +1,5 @@
 # SEC-XXX: <Title>
 
-## Metadata
-
 | Field|Value |
 |---|---|
 | ID | SEC-XXX |
