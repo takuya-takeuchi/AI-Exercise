@@ -35,10 +35,6 @@
 
 ## Threats / Risks
 
-* **リソース枯渇攻撃 (DoS)**: 巨大なファイルによるメモリやストレージの占有。
-
-## Threats / Risks
-
 * [THR-002-resource-exhaustion-dos](threats/THR-002-resource-exhaustion-dos.md)
 
 ## Mitigation
