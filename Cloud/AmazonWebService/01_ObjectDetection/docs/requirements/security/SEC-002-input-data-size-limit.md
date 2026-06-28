@@ -37,7 +37,9 @@
 
 * [THR-002-resource-exhaustion-dos](threats/THR-002-resource-exhaustion-dos.md)
 
-## Mitigation
+## Policy
 
-* **サイズ制限の適用**: APIエンドポイントまたはアップロード処理において、許容される最大ファイルサイズ（例: 10MB）を定義し、それを超えるリクエストは即座に拒否する。
-* **ストリーム処理の検討**: 大容量データの処理が必要な場合でも、メモリへの一括読み込みを避け、ストリーム処理を行うことでリソース消費を抑制する。
+| Item | Policy |
+| ---- | ------ |
+| Maximum Image File Size | 10MB |
+| Handling of Exceeded Size | Reject request with error |
