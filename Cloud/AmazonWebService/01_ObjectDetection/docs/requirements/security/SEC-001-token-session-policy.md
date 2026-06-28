@@ -42,10 +42,6 @@
 
 * [THR-001-token-abuse](threats/THR-001-token-abuse.md)
 
-## Related Threats
-
-* [THR-001](threats/THR-001-token-abuse.md)
-
 ## Policy
 
 | Item | Policy |

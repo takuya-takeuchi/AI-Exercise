@@ -78,10 +78,6 @@ docs/requirements/security/threats/THR-002-broken-access-control.md
 
 このセキュリティ要件に関連する Threat は、`Related Threats` にIDで参照する。
 
-## Related Threats
-
-* THR-XXX
-
 ## Policy
 
 この要件で守るべき具体的な方針を記載する。
