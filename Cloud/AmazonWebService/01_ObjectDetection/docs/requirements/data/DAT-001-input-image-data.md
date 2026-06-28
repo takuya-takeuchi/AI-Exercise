@@ -35,7 +35,7 @@
 
 ## Storage Requirement
 
-* 入力画像データは、処理後に S3 等のオブジェクトストレージに永続化される。
+* データは永続化されず、メモリ内または一時的な処理プロセス内でのみ保持される。
 
 ## Interface Requirement
 
@@ -58,13 +58,8 @@
 | ------- | ----------- |
 | Created | 画像アップロード時 |
 | Updated | なし |
-| Deleted | ユーザーによる削除、または保存期間経過時 |
+| Deleted | プロセス終了時 |
 
 ## Retention
 
-| Item               | Policy |
-| ------------------ | ------ |
-| Retention Period   | 業務要件に基づき設定（例: 30日間） |
-| User Deletion      | ユーザーのリクエストに基づき即時削除 |
-| Automatic Deletion | 保存期間経過後にバッチ処理で削除 |
-| Backup Retention   | バックアップポリシーに従う |
+* データは永続化されないため、保持ポリシーは適用されない。

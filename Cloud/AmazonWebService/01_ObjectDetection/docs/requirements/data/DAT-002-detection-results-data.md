@@ -41,7 +41,7 @@
 
 ## Storage Requirement
 
-* 検出結果データは、後続の分析や履歴参照のため、データベースに永続化される。
+* データは永続化されず、メモリ内または一時的な処理プロセス内でのみ保持される。
 
 ## Interface Requirement
 
@@ -63,14 +63,9 @@
 | Stage   | Description |
 | ------- | ----------- |
 | Created | 検出実行完了時 |
-| Updated | 検出結果の再計算時（必要に応じて） |
-| Deleted | 保存期間経過時 |
+| Updated | なし |
+| Deleted | プロセス終了時 |
 
 ## Retention
 
-| Item               | Policy |
-| ------------------ | ------ |
-| Retention Period   | 業務要件に基づき設定（例: 30日間） |
-| User Deletion      | なし |
-| Automatic Deletion | 保存期間経過後にバッチ処理で削除 |
-| Backup Retention   | バックアップポリシーに従う |
+* データは永続化されないため、保持ポリシーは適用されない。
